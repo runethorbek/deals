@@ -222,7 +222,8 @@ this document, and their feeds do not change because of it.
 
 DealRadar must read this document at the same exact ref as the feeds, so one
 commit gives a consistent set of monitor definitions and observations.
-DealRadar does not consume it yet.
+DealRadar stores these monitor definitions on import and uses them for its
+Daily summary and Watched threshold alerts (DealRadar #77).
 
 ### Document fields
 
@@ -266,10 +267,31 @@ links them.
 
 ### Versioning
 
-`contract_version` is one integer with no negotiation. Adding optional fields
-keeps the current version, and DealRadar ignores unknown keys within a known
-version. A breaking change uses a new `contract_version`, and DealRadar must
-support that version before Deals publishes it.
+`contract_version` is one integer with no negotiation. DealRadar validates the
+whole document: if any part is invalid, it rejects the whole document and keeps
+its previously stored monitor definitions. The product import still succeeds;
+the import response carries a warning, and the Daily summary notes that monitor
+definitions were not updated.
+
+Within version 1, only these changes are safe without DealRadar changes:
+
+- new top-level document keys, and new keys on a monitor entry; DealRadar
+  ignores them;
+- adding, removing, enabling, or disabling monitors, or changing display names
+  and thresholds, within the rules above.
+
+These additions keep version 1 but require DealRadar to support them before
+Deals publishes them, because DealRadar rejects them:
+
+- a new monitor `source`;
+- a new recommendation `strategy`;
+- a new key inside `recommendation` (DealRadar accepts exactly the keys listed
+  above for each strategy).
+
+The rollout order is DealRadar first, then Deals. A breaking change uses a new
+`contract_version`, and DealRadar must support that version before Deals
+publishes it; DealRadar ignores a document with an unsupported version and
+keeps its stored definitions.
 
 ## Consumer boundary and compatibility
 
