@@ -14,7 +14,7 @@
       "target_size": "46",
       "min_discount_percent": 30,
       "pages": 2,
-      "product_count": 129,
+      "product_count": 118,
       "status": "success"
     },
     {
@@ -27,10 +27,10 @@
       "status": "success"
     }
   ],
-  "checked_at": "2026-12-04T04:44:37.441Z",
+  "checked_at": "2026-12-05T12:31:52.047Z",
   "scanned_page_count": 4,
-  "scanned_product_count": 249,
-  "product_count": 249,
+  "scanned_product_count": 238,
+  "product_count": 238,
   "products": [
     {
       "brand": "BOSS",
@@ -63,7 +63,7 @@
         1083
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -98,7 +98,7 @@
         873
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -133,7 +133,7 @@
         873
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -168,7 +168,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -203,7 +203,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -238,7 +238,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -273,7 +273,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -308,7 +308,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -343,7 +343,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -378,7 +378,7 @@
         898
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -413,7 +413,7 @@
         798
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -448,7 +448,7 @@
         1248
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -483,7 +483,42 @@
         898
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "BOSS",
+      "product_name": "H-PERIN-PL-WG-264",
+      "product_type": "Bukser",
+      "color": "dark blue",
+      "title": "BOSS H-PERIN-PL-WG-264 - Bukser - dark blue",
+      "url": "https://www.zalando.dk/boss-perin-bukser-dark-blue-bb122e1dc-k11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/cbc2ecc6543541adb3ef60b6100cc880/19871508d04c4bd69b25d0a5ac68e6be.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "DealDesignerheart_outlinedBOSSH-PERIN-PL-WG-264 - Bukser - dark blue998,00 krMedianpris:1.995,00 kr-50%",
+      "original_price": 1995,
+      "current_price": 998,
+      "discount_percent": 50,
+      "discount_status": "calculated-from-prices",
+      "explicit_discount_percent": 50,
+      "price_candidates": [
+        1995,
+        998
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -518,7 +553,7 @@
         1298
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -542,7 +577,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "Dealheart_outlinedCalvin KleinMICRO BARLEYCORN SLIM - Bukser - roasted cashewfra648,00 krMedianpris:1.295,00 krSpar op til-50%",
+      "raw_card_text": "Dealheart_outlinedCalvin KleinMICRO BARLEYCORN SLIM - Bukser - roasted cashew648,00 krMedianpris:1.295,00 kr-50%",
       "original_price": 1295,
       "current_price": 648,
       "discount_percent": 50,
@@ -553,7 +588,42 @@
         648
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "Calvin Klein",
+      "product_name": "SLIM WOOL TEXTURED SUIT TROUSERS",
+      "product_type": "Bukser",
+      "color": "slate blue",
+      "title": "Calvin Klein SLIM WOOL TEXTURED SUIT TROUSERS - Bukser - slate blue",
+      "url": "https://www.zalando.dk/calvin-klein-micro-dot-slim-trouser-bukser-slate-blue-6ca22a03h-k11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/81e81c04402147e8aac7307340290440/33f7f69238814a5181c1c7b6c32f1bec.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "Dealheart_outlinedCalvin KleinSLIM WOOL TEXTURED SUIT TROUSERS - Bukser - slate blue673,00 krMedianpris:1.345,00 kr-50%",
+      "original_price": 1345,
+      "current_price": 673,
+      "discount_percent": 50,
+      "discount_status": "calculated-from-prices",
+      "explicit_discount_percent": 50,
+      "price_candidates": [
+        1345,
+        673
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -589,7 +659,42 @@
         1248
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "KARL LAGERFELD",
+      "product_name": "TROUSERS",
+      "product_type": "Bukser",
+      "color": "black",
+      "title": "KARL LAGERFELD TROUSERS - Bukser - black",
+      "url": "https://www.zalando.dk/karl-lagerfeld-trousers-bukser-black-k4822a045-q11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/1b595cdc2baf4e8db4ec404d47125ec5/8d2ae12485bf43c89a44f41110a2707a.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "DealDesignerheart_outlinedKARL LAGERFELDTROUSERS - Bukser - black1.148,00 krMedianpris:2.295,00 kr-50%",
+      "original_price": 2295,
+      "current_price": 1148,
+      "discount_percent": 50,
+      "discount_status": "calculated-from-prices",
+      "explicit_discount_percent": 50,
+      "price_candidates": [
+        2295,
+        1148
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -623,7 +728,7 @@
         499
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -657,7 +762,7 @@
         499
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -691,7 +796,7 @@
         499
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -726,7 +831,7 @@
         1167
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -761,42 +866,7 @@
         1297
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "BOSS",
-      "product_name": "LENON",
-      "product_type": "Bukser",
-      "color": "blue",
-      "title": "BOSS LENON - Bukser - blue",
-      "url": "https://www.zalando.dk/boss-lenon-bukser-open-blue-bb122a0wz-k12.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/6c40fe4b3d3d486fb3c116ca767b7ce9/080153252de6495b8c76f272f33ce807.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "DealDesignerheart_outlinedSponsoreretBOSSLENON - Bukser - bluefra972,00 krMedianpris:1.495,00 krSpar op til-35%",
-      "original_price": 1495,
-      "current_price": 972,
-      "discount_percent": 35,
-      "discount_status": "calculated-from-prices",
-      "explicit_discount_percent": 35,
-      "price_candidates": [
-        1495,
-        972
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -831,7 +901,7 @@
         842
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -855,7 +925,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "Dealheart_outlinedSponsoreretCalvin KleinSLIM WOOL TEXTURED SUIT TROUSERS - Bukser - black oyster874,00 krMedianpris:1.345,00 kr-35%",
+      "raw_card_text": "Dealheart_outlinedCalvin KleinSLIM WOOL TEXTURED SUIT TROUSERS - Bukser - black oyster874,00 krMedianpris:1.345,00 kr-35%",
       "original_price": 1345,
       "current_price": 874,
       "discount_percent": 35,
@@ -866,7 +936,7 @@
         874
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -900,7 +970,7 @@
         1102
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -923,7 +993,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "DealMix & matchheart_outlinedSelectedHabitbukser - dark sapphire777,00 krMedianpris:1.195,00 kr-35%",
+      "raw_card_text": "DealMix & matchheart_outlinedSelectedHabitbukser - dark sapphirefra777,00 krMedianpris:1.195,00 krSpar op til-35%",
       "original_price": 1195,
       "current_price": 777,
       "discount_percent": 35,
@@ -934,17 +1004,17 @@
         777
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
-      "brand": "Massimo Dutti",
-      "product_name": "100% LINEN TROUSERS WITH ELASTICATED WAIST",
+      "brand": "BOSS",
+      "product_name": "GENIUS",
       "product_type": "Bukser",
-      "color": "mottled dark blue",
-      "title": "Massimo Dutti 100% LINEN TROUSERS WITH ELASTICATED WAIST - Bukser - mottled dark blue",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-mottled-dark-blue-m3i22e0tv-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/6252ce84411e46b8b7b58ff4e4b8fefb/27baedb45c9d45f3a8b5958afebbe345.jpg?imwidth=300",
+      "color": "black",
+      "title": "BOSS GENIUS - Bukser - black",
+      "url": "https://www.zalando.dk/boss-genius-habitbukser-black-bb122a0vg-q11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/ac85688f85fe47588ddca85f3e26b1fd/fe6ac5033461466b8d7007a12011c35e.jpg?imwidth=300",
       "site": "zalando.dk",
       "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
@@ -958,18 +1028,18 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "Dealheart_outlinedMassimo Dutti100% LINEN TROUSERS WITH ELASTICATED WAIST - Bukser - mottled dark blue600,00 krMedianpris:900,00 kr-33%",
-      "original_price": 900,
-      "current_price": 600,
-      "discount_percent": 33.3,
+      "raw_card_text": "DealDesignerheart_outlinedBOSSGENIUS - Bukser - blackfra1.088,04 krMedianpris:1.633,74 krSpar op til-33%",
+      "original_price": 1633.74,
+      "current_price": 1088.04,
+      "discount_percent": 33.4,
       "discount_status": "calculated-from-prices",
       "explicit_discount_percent": 33,
       "price_candidates": [
-        900,
-        600
+        1633.74,
+        1088.04
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -981,7 +1051,7 @@
       "url": "https://www.zalando.dk/boss-habitbukser-light-beige-one-bb122a187-b11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/2d44e24123d64fb1b46b72155764ab08/d4768ca434c247818a3744fc120f804b.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -1005,7 +1075,7 @@
         1119.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1041,7 +1111,7 @@
         1259.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1076,7 +1146,7 @@
         1259.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1111,7 +1181,7 @@
         1259.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1146,7 +1216,7 @@
         1259.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1158,7 +1228,7 @@
       "url": "https://www.zalando.dk/hugo-bukser-open-blue-thirtyeight-hu722e0mx-k11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/9a8068b79c2c446e91dc3d6d703c5b48/590f2730d6c441e59cb4c49e15ede7b9.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -1182,43 +1252,7 @@
         874.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "HUGO",
-      "product_name": "HUGO GATUR264",
-      "product_type": "Bukser",
-      "color": "brown melange three",
-      "title": "HUGO HUGO GATUR264 - Bukser - brown melange three",
-      "url": "https://www.zalando.dk/hugo-hugo-gatur264-habitbukser-brown-melange-three-hu722e0ne-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/3152bdd24f9b43d5968e117a23157f55/390a9204e3bd47df8908d7642244cb85.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "DealDesignerheart_outlinedHUGOHUGO GATUR264 - Bukser - brown melange three1.049,30 krNormalpris:1.499,00 kr-30%Sidste laveste pris:1.199,20 kr-13%",
-      "original_price": 1499,
-      "current_price": 1049.3,
-      "discount_percent": 30,
-      "discount_status": "calculated-from-prices",
-      "explicit_discount_percent": 30,
-      "price_candidates": [
-        1499,
-        1199.2,
-        1049.3
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1230,7 +1264,7 @@
       "url": "https://www.zalando.dk/hugo-hugo-hogan263x-bukser-dark-blue-five-hu722a0sc-k11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/8e436941a364446c87e66cd1169c41c1/8629314a03754639bda3c5b7b0352609.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -1253,7 +1287,7 @@
         909.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1277,7 +1311,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "DealDesignerheart_outlinedSponsoreretOscar JacobsonDEL - Bukser - balsam green1.189,00 krMedianpris:1.699,00 kr-30%",
+      "raw_card_text": "DealDesignerheart_outlinedOscar JacobsonDEL - Bukser - balsam green1.189,00 krMedianpris:1.699,00 kr-30%",
       "original_price": 1699,
       "current_price": 1189,
       "discount_percent": 30,
@@ -1288,42 +1322,7 @@
         1189
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "100% LINEN HOUNDSTOOTH TROUSERS",
-      "product_type": "Bukser",
-      "color": "mottled dark brown",
-      "title": "Massimo Dutti 100% LINEN HOUNDSTOOTH TROUSERS - Bukser - mottled dark brown",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-mottled-dark-brown-m3i22e0tk-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/57a87265ba42453e88d77bd77aedf119/2528d5d1ce6b44488e840501a51466a3.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Dealheart_outlinedMassimo Dutti100% LINEN HOUNDSTOOTH TROUSERS - Bukser - mottled dark brown600,00 krMedianpris:850,00 kr-29%",
-      "original_price": 850,
-      "current_price": 600,
-      "discount_percent": 29.4,
-      "discount_status": "calculated-from-prices",
-      "explicit_discount_percent": 29,
-      "price_candidates": [
-        850,
-        600
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1359,7 +1358,7 @@
         519
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1394,42 +1393,7 @@
         1196
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "BOSS",
-      "product_name": "LENON",
-      "product_type": "Bukser",
-      "color": "dark grey",
-      "title": "BOSS LENON - Bukser - dark grey",
-      "url": "https://www.zalando.dk/boss-lenon-habitbukser-dark-grey-bb122a0wz-c11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/7e02a36b0a834775a77e359628b57622/83149518a5674d76b31b6437ac5f0656.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "DealDesignerheart_outlinedBOSSLENON - Bukser - dark greyfra1.121,00 krMedianpris:1.495,00 krSpar op til-25%",
-      "original_price": 1495,
-      "current_price": 1121,
-      "discount_percent": 25,
-      "discount_status": "calculated-from-prices",
-      "explicit_discount_percent": 25,
-      "price_candidates": [
-        1495,
-        1121
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1464,7 +1428,41 @@
         1196
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "HUGO",
+      "product_type": "Bukser",
+      "color": "beige overflow",
+      "title": "HUGO - Bukser - beige overflow",
+      "url": "https://www.zalando.dk/hugo-bukser-beige-overflow-hu722a0r7-n11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/d77abc2aa8624934af7522d291a0265c/a013c887f2a141dab63d31bf5f186fca.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "DealDesignerheart_outlinedHUGOBukser - beige overflow1.009,00 krMedianpris:1.345,00 kr-25%",
+      "original_price": 1345,
+      "current_price": 1009,
+      "discount_percent": 25,
+      "discount_status": "calculated-from-prices",
+      "explicit_discount_percent": 25,
+      "price_candidates": [
+        1345,
+        1009
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1499,77 +1497,7 @@
         1121
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "LINEN SUIT TROUSERS",
-      "product_type": "Habitbukser",
-      "color": "beige",
-      "title": "Massimo Dutti LINEN SUIT TROUSERS - Habitbukser - beige",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-beige-m3i22a0aq-b11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/21b510bef8634e3e97459bac1d6febcf/0e35e60ad3aa4429b89c6b9fce09c4d1.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "DealMix & matchheart_outlinedMassimo DuttiLINEN SUIT TROUSERS - Habitbukser - beige700,00 krMedianpris:900,00 kr-22%",
-      "original_price": 900,
-      "current_price": 700,
-      "discount_percent": 22.2,
-      "discount_status": "calculated-from-prices",
-      "explicit_discount_percent": 22,
-      "price_candidates": [
-        900,
-        700
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "TAPERED FIT LINEN TROUSERS",
-      "product_type": "Bukser",
-      "color": "dark green",
-      "title": "Massimo Dutti TAPERED FIT LINEN TROUSERS - Bukser - dark green",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-dark-green-m3i22e0s3-m11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/79c0f5b884464745831248aa0ef50128/9f76851ee49d45e68eff7bca4ed7b4bb.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Dealheart_outlinedMassimo DuttiTAPERED FIT LINEN TROUSERS - Bukser - dark green700,00 krMedianpris:900,00 kr-22%",
-      "original_price": 900,
-      "current_price": 700,
-      "discount_percent": 22.2,
-      "discount_status": "calculated-from-prices",
-      "explicit_discount_percent": 22,
-      "price_candidates": [
-        900,
-        700
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1580,7 +1508,7 @@
       "url": "https://www.zalando.dk/boss-bukser-black-bb122e0lu-q11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/c4ae3e8587d14ebf89f6f6c115fe0b3a/3a9b7041dee94b24b4ec897a4bbad529.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -1592,7 +1520,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "DealDesignerheart_outlinedBOSSBukser - black1.599,20 krMedianpris:1.999,00 kr-20%",
+      "raw_card_text": "DealDesignerheart_outlinedSponsoreretBOSSBukser - black1.599,20 krMedianpris:1.999,00 kr-20%",
       "original_price": 1999,
       "current_price": 1599.2,
       "discount_percent": 20,
@@ -1603,7 +1531,7 @@
         1599.2
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1614,7 +1542,7 @@
       "url": "https://www.zalando.dk/boss-bukser-open-brown-eight-bb122e1f1-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/0bc8d44b970f47e3a1d4003e3a01d097/432aea67ea4c4ce8a7cd93a0f696f58f.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -1637,17 +1565,17 @@
         1759.2
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
-      "brand": "Massimo Dutti",
-      "product_name": "LINEN SUIT TROUSERS",
+      "brand": "BOSS",
+      "product_name": "GENIUS",
       "product_type": "Bukser",
-      "color": "mottled dark blue",
-      "title": "Massimo Dutti LINEN SUIT TROUSERS - Bukser - mottled dark blue",
-      "url": "https://www.zalando.dk/massimo-dutti-habitbukser-mottled-dark-blue-m3i22a0ap-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/192d481c0457405ea122220534d36536/2a36c73ba5954aa59ba20764b1be76a2.jpg?imwidth=300",
+      "color": "dark blue",
+      "title": "BOSS GENIUS - Bukser - dark blue",
+      "url": "https://www.zalando.dk/boss-genius-habitbukser-dark-blue-bb122a0ve-k11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/4cd9fa938ed642b4892e319d3fdc38b3/9bed3f7cb2a2497bbb89ebe0021214bb.jpg?imwidth=300",
       "site": "zalando.dk",
       "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
@@ -1661,18 +1589,53 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "DealMix & matchheart_outlinedMassimo DuttiLINEN SUIT TROUSERS - Bukser - mottled dark blue700,00 krMedianpris:850,00 kr-18%",
-      "original_price": 850,
-      "current_price": 700,
-      "discount_percent": 17.6,
+      "raw_card_text": "DealDesignerheart_outlinedBOSSGENIUS - Bukser - dark blue1.439,20 krMedianpris:1.799,00 kr-20%",
+      "original_price": 1799,
+      "current_price": 1439.2,
+      "discount_percent": 20,
       "discount_status": "calculated-from-prices",
-      "explicit_discount_percent": 18,
+      "explicit_discount_percent": 20,
       "price_candidates": [
-        850,
-        700
+        1799,
+        1439.2
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "BOSS",
+      "product_name": "WENTEN",
+      "product_type": "Bukser",
+      "color": "black",
+      "title": "BOSS WENTEN - Bukser - black",
+      "url": "https://www.zalando.dk/boss-wenten-habitbukser-black-bb122a0va-q11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/4050d332707f44fa881ff6e54323c9f5/7f9b79d690394e07ba3907d95ebb5e40.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "DealDesignerheart_outlinedBOSSWENTEN - Bukser - black1.439,20 krMedianpris:1.799,00 kr-20%",
+      "original_price": 1799,
+      "current_price": 1439.2,
+      "discount_percent": 20,
+      "discount_status": "calculated-from-prices",
+      "explicit_discount_percent": 20,
+      "price_candidates": [
+        1799,
+        1439.2
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1707,42 +1670,7 @@
         1436
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "BOSS",
-      "product_name": "H LENON",
-      "product_type": "Habitbukser",
-      "color": "black",
-      "title": "BOSS H LENON - Habitbukser - black",
-      "url": "https://www.zalando.dk/boss-h-lenon-bukser-black-bb122e0k2-q11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/b17d8d2512f9450f89041701496fd773/aab6c6c2d9554a7b9be4d6ae6ff1cbb5.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "DealDesignerheart_outlinedBOSSH LENON - Habitbukser - blackfra1.436,00 krMedianpris:1.595,00 krSpar op til-20%",
-      "original_price": 1595,
-      "current_price": 1436,
-      "discount_percent": 10,
-      "discount_status": "calculated-from-prices",
-      "explicit_discount_percent": 20,
-      "price_candidates": [
-        1595,
-        1436
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1777,7 +1705,7 @@
         1436
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1812,7 +1740,7 @@
         764
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1823,7 +1751,7 @@
       "url": "https://www.zalando.dk/arket-bukser-dark-blue-aru22e02q-k11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/ce5bfb3bf5e4452d9c53ecf5b07db81d/3d90161326894432be2ddc319ae41a10.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -1835,7 +1763,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "Nyhedheart_outlinedSponsoreretARKETBukser - dark blue950,00 kr",
+      "raw_card_text": "Nyhedheart_outlinedARKETBukser - dark blue950,00 kr",
       "original_price": null,
       "current_price": 950,
       "discount_percent": null,
@@ -1845,7 +1773,74 @@
         950
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "ARKET",
+      "product_type": "Bukser",
+      "color": "mottled dark blue",
+      "title": "ARKET - Bukser - mottled dark blue",
+      "url": "https://www.zalando.dk/arket-bukser-mottled-dark-blue-aru22e01g-k12.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/cf498b8db10d47b4acf914a7b81b502d/902183a5e1fc4a1f88af1ec6fa22576c.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "Nyhedheart_outlinedARKETBukser - mottled dark blue1.040,00 kr",
+      "original_price": null,
+      "current_price": 1040,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1040
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "ARKET",
+      "product_name": "ARKET LOOSE FIT TROUSERS",
+      "product_type": "Bukser",
+      "color": "charcoal",
+      "title": "ARKET ARKET LOOSE FIT TROUSERS - Bukser - charcoal",
+      "url": "https://www.zalando.dk/arket-arket-loose-fit-trousers-bukser-charcoal-aru22e01f-q12.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/b0c2ad3f4e934a0c9cbdbbcc3a2c2817/bbc137686b0a46a68408b0007744eaae.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "heart_outlinedARKETARKET LOOSE FIT TROUSERS - Bukser - charcoal1.150,00 kr",
+      "original_price": null,
+      "current_price": 1150,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1150
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1857,7 +1852,7 @@
       "url": "https://www.zalando.dk/arket-arket-wide-pull-on-trousers-bukser-black-aru22e029-q11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/c8a1746e30934607b17f7b3b8c87f18a/d236fa20fe824d399f56513dab2002ca.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -1869,7 +1864,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "Mix & matchheart_outlinedSponsoreretARKETARKET WIDE PULL-ON TROUSERS - Bukser - black950,00 kr",
+      "raw_card_text": "Mix & matchheart_outlinedARKETARKET WIDE PULL-ON TROUSERS - Bukser - black950,00 kr",
       "original_price": null,
       "current_price": 950,
       "discount_percent": null,
@@ -1879,7 +1874,7 @@
         950
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1891,7 +1886,7 @@
       "url": "https://www.zalando.dk/blaeck-chino-ecru-b2o22e00t-a12.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/a695b4bd20c1461e9b2a33c25448d910/7abe7f2b77ba4c098dc8943439546887.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -1913,7 +1908,7 @@
         699
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1946,7 +1941,7 @@
         1849
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -1957,7 +1952,7 @@
       "url": "https://www.zalando.dk/boggi-milano-boggi-milano-b-sustainable-city-trousers-in-flannel-bukser-navy-blue-bq122e09a-k11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/976f1d627b824e759f0c3231cad1110e/e65c54b254164af09c93a3a1884539c7.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -1979,7 +1974,7 @@
         2099
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2012,7 +2007,7 @@
         1549
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2045,7 +2040,40 @@
         2299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "Bogner",
+      "product_type": "Bukser",
+      "color": "navy",
+      "title": "Bogner - Bukser - navy",
+      "url": "https://www.zalando.dk/bogner-bukser-navy-bo722a00h-k11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/c17e31114d5f45a78d00e41ee69f16db/bc66cc1d4db04979b4f6bea23f3dc536.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "DesignerNyhedheart_outlinedBognerBukser - navy2.800,00 kr",
+      "original_price": null,
+      "current_price": 2800,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        2800
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2078,7 +2106,7 @@
         2195
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2111,7 +2139,7 @@
         1799
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2144,7 +2172,7 @@
         1799
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2177,7 +2205,40 @@
         1095
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "BOSS",
+      "product_type": "Bukser",
+      "color": "deepest burgundy",
+      "title": "BOSS - Bukser - deepest burgundy",
+      "url": "https://www.zalando.dk/boss-bukser-deepest-burgundy-bb122a19d-g11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/91524bb08d444f9188a4364c1c819386/4ae96da2c2254b3aa14d6745d14684f8.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "DesignerNyhedheart_outlinedBOSSBukser - deepest burgundy1.795,00 kr",
+      "original_price": null,
+      "current_price": 1795,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1795
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2210,7 +2271,7 @@
         1799
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2233,7 +2294,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "DesignerMix & matchheart_outlinedBOSSHabitbukser - dark blue one1.799,00 kr",
+      "raw_card_text": "DesignerMix & matchheart_outlinedSponsoreretBOSSHabitbukser - dark blue one1.799,00 kr",
       "original_price": null,
       "current_price": 1799,
       "discount_percent": null,
@@ -2243,7 +2304,7 @@
         1799
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2277,7 +2338,41 @@
         1799
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "BOSS",
+      "product_name": "GENIUS",
+      "product_type": "Bukser",
+      "color": "dark taupe",
+      "title": "BOSS GENIUS - Bukser - dark taupe",
+      "url": "https://www.zalando.dk/boss-genius-bukser-dark-taupe-bb122a16t-b11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/b2bb195bb7a04a288e9535e1969c3378/8045bd881e724fc1a3c9c609a7422ec3.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "DesignerNyhedheart_outlinedBOSSGENIUS - Bukser - dark taupe2.495,00 kr",
+      "original_price": null,
+      "current_price": 2495,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        2495
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2311,7 +2406,7 @@
         2195
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2345,7 +2440,7 @@
         1999
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2379,7 +2474,75 @@
         2795
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "BOSS",
+      "product_name": "LENON",
+      "product_type": "Bukser",
+      "color": "blue",
+      "title": "BOSS LENON - Bukser - blue",
+      "url": "https://www.zalando.dk/boss-lenon-bukser-open-blue-bb122a0wz-k12.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/6c40fe4b3d3d486fb3c116ca767b7ce9/080153252de6495b8c76f272f33ce807.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "Designerheart_outlinedSponsoreretBOSSLENON - Bukser - bluefra1.495,00 kr",
+      "original_price": null,
+      "current_price": 1495,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1495
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "BOSS",
+      "product_name": "LENON",
+      "product_type": "Bukser",
+      "color": "dark grey",
+      "title": "BOSS LENON - Bukser - dark grey",
+      "url": "https://www.zalando.dk/boss-lenon-habitbukser-dark-grey-bb122a0wz-c11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/7e02a36b0a834775a77e359628b57622/83149518a5674d76b31b6437ac5f0656.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "Designerheart_outlinedSponsoreretBOSSLENON - Bukser - dark greyfra1.495,00 kr",
+      "original_price": null,
+      "current_price": 1495,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1495
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2413,7 +2576,7 @@
         1599
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2447,7 +2610,7 @@
         1495
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2481,19 +2644,19 @@
         1599
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
-      "brand": "BOSS",
-      "product_name": "PERIN",
+      "brand": "Calvin Klein",
+      "product_name": "Slim Micro-Texture Pure Wool Suit Trousers",
       "product_type": "Bukser",
-      "color": "dark taupe",
-      "title": "BOSS PERIN - Bukser - dark taupe",
-      "url": "https://www.zalando.dk/boss-perin-habitbukser-dark-taupe-bb122a197-b11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/e5086850ad03449c87e89637d5c283aa/de7d63144017484d997ff0831e7d06e9.jpg?imwidth=300",
+      "color": "ink",
+      "title": "Calvin Klein Slim Micro-Texture Pure Wool Suit Trousers - Bukser - ink",
+      "url": "https://www.zalando.dk/calvin-klein-micro-texture-slim-trouser-seasonal-tailoring-bukser-ink-6ca22a03p-k11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/4e98ec1b13134c77a1e52421e4fa00d7/c7336a79dd0648ef884af67f7cd13786.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -2505,17 +2668,51 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "DesignerNyhedheart_outlinedBOSSPERIN - Bukser - dark taupefra1.999,00 kr",
+      "raw_card_text": "NyhedMix & matchheart_outlinedCalvin KleinSlim Micro-Texture Pure Wool Suit Trousers - Bukser - ink1.295,00 kr",
       "original_price": null,
-      "current_price": 1999,
+      "current_price": 1295,
       "discount_percent": null,
       "discount_status": "no-discount-found",
       "explicit_discount_percent": null,
       "price_candidates": [
-        1999
+        1295
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "Falconeri",
+      "product_name": "ULTRASOFT CASUAL TROUSERS",
+      "product_type": "Træningsbukser",
+      "color": "dark grey",
+      "title": "Falconeri ULTRASOFT CASUAL TROUSERS - Træningsbukser - dark grey",
+      "url": "https://www.zalando.dk/falconeri-traningsbukser-grigio-mel-scuro-faw22e000-c13.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/2a80afed582c45b09cdd3c881f58a7de/f8c912aec6eb4253a37c354f3c4c3352.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "TopbedømtMix & matchheart_outlinedFalconeriULTRASOFT CASUAL TROUSERS - Træningsbukser - dark grey2.439,00 kr",
+      "original_price": null,
+      "current_price": 2439,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        2439
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2549,7 +2746,7 @@
         1795
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2561,7 +2758,7 @@
       "url": "https://www.zalando.dk/hugo-tony262x-bukser-open-blue-thirtyfour-hu722e0ny-k11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/03e9fabe45654c5f9c317932a6ab51de/5aad724c516d48b9b40a9cafd3b26574.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -2583,7 +2780,7 @@
         1399
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2595,7 +2792,7 @@
       "url": "https://www.zalando.dk/hugo-tonyno-bukser-medium-grey-hu722a0sn-c11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/1dea44d277af4c4a91c8a2eee8aac5ad/a1c8c885487148679125bcc76a3fa180.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -2617,7 +2814,7 @@
         1599
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2651,7 +2848,7 @@
         1599
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2685,7 +2882,7 @@
         1245
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2718,40 +2915,7 @@
         799
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Mango",
-      "product_type": "Bukser",
-      "color": "brown",
-      "title": "Mango - Bukser - brown",
-      "url": "https://www.zalando.dk/mango-adult-bukser-brown-m9122e1i4-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/472ce1a294804b008922c6e1bc851f75/594e8f3c5ea34ab293299841bb5819fe.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Mix & matchheart_outlinedMangoBukser - brown799,00 kr",
-      "original_price": null,
-      "current_price": 799,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        799
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2784,7 +2948,7 @@
         699
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2817,7 +2981,7 @@
         899
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2851,7 +3015,7 @@
         399
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -2884,478 +3048,7 @@
         799
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_type": "Bukser",
-      "color": "brown",
-      "title": "Massimo Dutti - Bukser - brown",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-brown-m3i22e0ua-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/4aff5bc7a85941689a12fdf306b9a5c4/706d5d49564246e8ab6bb893ea4faf1d.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "TopbedømtDealheart_outlinedMassimo DuttiBukser - brown800,00 krSidste laveste pris:1.000,00 kr-20%",
-      "original_price": null,
-      "current_price": 800,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1000,
-        800
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_type": "Bukser",
-      "color": "dark blue",
-      "title": "Massimo Dutti - Bukser - dark blue",
-      "url": "https://www.zalando.dk/massimo-dutti-habitbukser-dark-blue-m3i22a0b8-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/e1c8184fece546eb8f935fd2338892f3/9d613cf7f8ae4d398d6cce20dc93251e.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Mix & matchheart_outlinedMassimo DuttiBukser - dark blue1.000,00 kr",
-      "original_price": null,
-      "current_price": 1000,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1000
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_type": "Bukser",
-      "color": "mottled dark grey",
-      "title": "Massimo Dutti - Bukser - mottled dark grey",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-mottled-dark-grey-m3i22e0wb-c11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/de46d4dce1384ff4bb2318a4b5879d71/b93088fe7f174d94b882e9c598659c86.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Nyhedheart_outlinedMassimo DuttiBukser - mottled dark grey1.000,00 kr",
-      "original_price": null,
-      "current_price": 1000,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1000
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_type": "Habitbukser",
-      "color": "dark grey",
-      "title": "Massimo Dutti - Habitbukser - dark grey",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-dark-grey-m3i22a0bv-c11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/ae6a8aab039e4c89b1a2f4f40a821bd7/ee48a28914144708895b59e452e1864b.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Mix & matchheart_outlinedMassimo DuttiHabitbukser - dark grey1.200,00 kr",
-      "original_price": null,
-      "current_price": 1200,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1200
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_type": "Habitbukser",
-      "color": "grey",
-      "title": "Massimo Dutti - Habitbukser - grey",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-grey-m3i22a0b5-c11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/9303a28688dc4c958137ff37830c228c/a2567bf0da174ff4bdf0a07836872c5d.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Mix & matchheart_outlinedMassimo DuttiHabitbukser - grey1.000,00 kr",
-      "original_price": null,
-      "current_price": 1000,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1000
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_type": "Habitbukser",
-      "color": "mottled dark blue",
-      "title": "Massimo Dutti - Habitbukser - mottled dark blue",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-mottled-dark-blue-m3i22e0ud-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/bd5951a1086a499d8180ee1282b3afaf/585c2ff280174f77bc7b69c7b256b63a.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Mix & matchheart_outlinedMassimo DuttiHabitbukser - mottled dark blue1.000,00 kr",
-      "original_price": null,
-      "current_price": 1000,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1000
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "100% LINEN TROUSERS WITH ELASTICATED WAIST",
-      "product_type": "Bukser",
-      "color": "beige",
-      "title": "Massimo Dutti 100% LINEN TROUSERS WITH ELASTICATED WAIST - Bukser - beige",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-beige-m3i22e0tv-b11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/a432c7ae51f1490a8cf9a4b9de6513ab/f763e95d9afc47b9a4295373b845901b.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "heart_outlinedMassimo Dutti100% LINEN TROUSERS WITH ELASTICATED WAIST - Bukser - beige900,00 kr",
-      "original_price": null,
-      "current_price": 900,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        900
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "100% WOOL STRIPED SUIT TROUSERS",
-      "product_type": "Habitbukser",
-      "color": "dark grey",
-      "title": "Massimo Dutti 100% WOOL STRIPED SUIT TROUSERS - Habitbukser - dark grey",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-dark-grey-m3i22a0be-c11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/96d26016e6584bf39dc9b86c48ebd007/aeffe1c24ced4454935a91fddd5e2fe8.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Mix & matchheart_outlinedMassimo Dutti100% WOOL STRIPED SUIT TROUSERS - Habitbukser - dark grey1.200,00 kr",
-      "original_price": null,
-      "current_price": 1200,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1200
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "100% WOOL SUIT PANTS",
-      "product_type": "Bukser",
-      "color": "black",
-      "title": "Massimo Dutti 100% WOOL SUIT PANTS - Bukser - black",
-      "url": "https://www.zalando.dk/massimo-dutti-chinos-black-m3i22e0uz-q11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/9ac4f7a1a7d142b99e2ea5e7dd0902d1/79f91c3f2b37401c9b3c186b05f844bb.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Mix & matchheart_outlinedMassimo Dutti100% WOOL SUIT PANTS - Bukser - black1.200,00 kr",
-      "original_price": null,
-      "current_price": 1200,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1200
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "HERRINGBONE SUIT TROUSERS",
-      "product_type": "Habitbukser",
-      "color": "mottled dark blue",
-      "title": "Massimo Dutti HERRINGBONE SUIT TROUSERS - Habitbukser - mottled dark blue",
-      "url": "https://www.zalando.dk/massimo-dutti-herringbone-suit-pants-bukser-mottled-dark-blue-m3i22e0ur-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/61196a5cceb04e0085afdc35bec03a8c/fe9f8aea622144558158c6fe67c90cc3.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Mix & matchheart_outlinedMassimo DuttiHERRINGBONE SUIT TROUSERS - Habitbukser - mottled dark blue1.200,00 kr",
-      "original_price": null,
-      "current_price": 1200,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1200
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "TAPERED FIT LINEN TROUSERS",
-      "product_type": "Bukser",
-      "color": "beige",
-      "title": "Massimo Dutti TAPERED FIT LINEN TROUSERS - Bukser - beige",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-beige-m3i22e0s3-b12.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/2ed4889f084342e7a2f90d3d45d90a64/177d63e2c0f14287a478454f5cec8073.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "heart_outlinedMassimo DuttiTAPERED FIT LINEN TROUSERS - Bukser - beige900,00 kr",
-      "original_price": null,
-      "current_price": 900,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        900
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "TAPERED FIT LINEN TROUSERS",
-      "product_type": "Bukser",
-      "color": "mottled dark blue",
-      "title": "Massimo Dutti TAPERED FIT LINEN TROUSERS - Bukser - mottled dark blue",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-mottled-dark-blue-m3i22e0s3-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/58961e755b204f828b8ac0c056a48b5d/91f173b7a71f4eb2ba2301517817fc1f.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "heart_outlinedMassimo DuttiTAPERED FIT LINEN TROUSERS - Bukser - mottled dark blue900,00 kr",
-      "original_price": null,
-      "current_price": 900,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        900
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "TAPERED FIT LINEN TROUSERS",
-      "product_type": "Bukser",
-      "color": "white",
-      "title": "Massimo Dutti TAPERED FIT LINEN TROUSERS - Bukser - white",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-white-m3i22e0s3-a11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/639a3287f9714912aa3c376b4a140dea/b496eef8da644f9d9e2c92a6534449a4.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "heart_outlinedMassimo DuttiTAPERED FIT LINEN TROUSERS - Bukser - white900,00 kr",
-      "original_price": null,
-      "current_price": 900,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        900
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Massimo Dutti",
-      "product_name": "WOOL SUIT PANTS",
-      "product_type": "Bukser",
-      "color": "dark blue",
-      "title": "Massimo Dutti WOOL SUIT PANTS - Bukser - dark blue",
-      "url": "https://www.zalando.dk/massimo-dutti-habitbukser-dark-blue-m3i22e0vu-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/a5f86493431e413595efa716bb3219de/53a51b4a67064b70b6f0ae8619d6da5f.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "NyhedMix & matchheart_outlinedMassimo DuttiWOOL SUIT PANTS - Bukser - dark blue1.200,00 kr",
-      "original_price": null,
-      "current_price": 1200,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1200
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3389,7 +3082,7 @@
         289
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3423,7 +3116,7 @@
         256
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3435,7 +3128,7 @@
       "url": "https://www.zalando.dk/next-regular-fit-signature-drawstring-trousers-chino-green-nx322e1mm-m11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/6686c1d7a9844cdfbc4ae10481a618c1/54193290ae354b31ae31c57407b383f5.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -3458,7 +3151,7 @@
         415
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3470,7 +3163,7 @@
       "url": "https://www.zalando.dk/next-regular-fit-signature-drawstring-trousers-chino-navy-nx322e1mm-k11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/fc8f4f73e02b4b629657ebdbb12a7ab6/cb4c604b95bb452a8af17b99e2c3595e.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -3493,7 +3186,7 @@
         415
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3528,7 +3221,41 @@
         415
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "Next",
+      "product_name": "REGULAR FIT - SIGNATURE DRAWSTRING TROUSERS",
+      "product_type": "Bukser",
+      "color": "white",
+      "title": "Next REGULAR FIT - SIGNATURE DRAWSTRING TROUSERS - Bukser - white",
+      "url": "https://www.zalando.dk/next-regular-fit-signature-drawstring-trousers-bukser-white-nx322e1mm-a11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/9dbb428325064506aa00a24f2cc7719d/d8d95b12b69b408da73bf34656a0a25a.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "heart_outlinedNextREGULAR FIT - SIGNATURE DRAWSTRING TROUSERS - Bukser - white830,00 kr",
+      "original_price": null,
+      "current_price": 830,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        830
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3562,40 +3289,7 @@
         912
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "OFFICINE GENERALE",
-      "product_type": "Bukser",
-      "color": "coffe/beige",
-      "title": "OFFICINE GENERALE - Bukser - coffe/beige",
-      "url": "https://www.zalando.dk/officine-generale-bukser-coffebeige-ge022e017-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/b9ddbea58cfb43fda378f3d4ca8aa1c0/12e7738e18e64dad9284ab38f2543f6a.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Designerheart_outlinedOFFICINE GENERALEBukser - coffe/beige3.295,00 kr",
-      "original_price": null,
-      "current_price": 3295,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        3295
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3628,40 +3322,7 @@
         3295
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "OFFICINE GENERALE",
-      "product_type": "Bukser",
-      "color": "dark navy",
-      "title": "OFFICINE GENERALE - Bukser - dark navy",
-      "url": "https://www.zalando.dk/officine-generale-hugo-italian-fresco-bukser-dark-navy-ge022e007-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/b4cb709a66044358a4886695805c4757/c083b29e52f04b87a4c59e70be12fc7e.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Designerheart_outlinedOFFICINE GENERALEBukser - dark navy2.645,00 kr",
-      "original_price": null,
-      "current_price": 2645,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        2645
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3695,7 +3356,7 @@
         1799
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3729,7 +3390,7 @@
         1799
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3763,41 +3424,7 @@
         1799
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Oscar Jacobson",
-      "product_name": "DANDY TROUSERS",
-      "product_type": "Chino",
-      "color": "white grass",
-      "title": "Oscar Jacobson DANDY TROUSERS - Chino - white grass",
-      "url": "https://www.zalando.dk/oscar-jacobson-dandy-trousers-chino-white-grass-sj322e030-a11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/78df4e886d844f368548a3640ad446be/81b99e6de6b248119a5c1c29d396edd1.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "Designerheart_outlinedSponsoreretOscar JacobsonDANDY TROUSERS - Chino - white grass1.699,00 kr",
-      "original_price": null,
-      "current_price": 1699,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1699
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3831,7 +3458,7 @@
         1699
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3866,7 +3493,7 @@
         979
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3900,7 +3527,7 @@
         1999
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -3934,41 +3561,7 @@
         1999
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "Oscar Jacobson",
-      "product_name": "DENZ",
-      "product_type": "Chino",
-      "color": "dark blue",
-      "title": "Oscar Jacobson DENZ - Chino - dark blue",
-      "url": "https://www.zalando.dk/oscar-jacobson-chino-dark-blue-sj322e00z-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/06c48cf76bc241e6a942ebb1c2eeb82c/8133b8d4d0864c87b1bc4456a8d406b8.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "DesignerMix & matchheart_outlinedOscar JacobsonDENZ - Chino - dark blue1.799,00 kr",
-      "original_price": null,
-      "current_price": 1799,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1799
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -4002,7 +3595,7 @@
         4595
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -4036,7 +3629,7 @@
         4595
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -4048,7 +3641,7 @@
       "url": "https://www.zalando.dk/sandro-pantalon-costume-croise-fantaisie-bukser-chocolat-marine-sad22a03j-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/75bee6ea96f5407a9fe3a1fbd4edd4b9/c62d73ac2fa549cab3398f5938bf649c.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -4070,7 +3663,7 @@
         2785
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -4099,35 +3692,7 @@
         2480
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_type": "Business sko",
-      "color": "black",
-      "title": "Scarosso - Business sko - black",
-      "url": "https://www.zalando.dk/scarosso-snoeresko-black-sr612c05m-q11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/343815a1c5d745ec9006ddfaf0b861b7/abbc4fcb3b26447698b1a24b36eca723.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoBusiness sko - black2.360,00 kr",
-      "original_price": null,
-      "current_price": 2360,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        2360
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4155,7 +3720,7 @@
         2480
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4165,7 +3730,7 @@
       "url": "https://www.zalando.dk/scarosso-snoeresko-brown-calf-sr612c06s-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/58c18feb1c51459e8c7fb6c56627c857/066208d8a81943d7af50f66fa96164c4.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -4183,7 +3748,7 @@
         2865
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4211,7 +3776,7 @@
         2245
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4221,7 +3786,7 @@
       "url": "https://www.zalando.dk/scarosso-loafers-brown-calf-sr612c02f-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/c03c765e466c43d4863333580cd3b124/6c5c4e28d66c4d21a2f0e04295edd396.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -4239,7 +3804,7 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4267,35 +3832,7 @@
         2090
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_type": "Loafers",
-      "color": "brown suede",
-      "title": "Scarosso - Loafers - brown suede",
-      "url": "https://www.zalando.dk/scarosso-loafers-brown-suede-sr612c02f-o12.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/acd1fd72daef4e939d06cdf0a7f9a689/8651be49208e491cbade1d9689672ac5.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoLoafers - brown suede2.360,00 kr",
-      "original_price": null,
-      "current_price": 2360,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        2360
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4324,7 +3861,7 @@
         1915
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4334,7 +3871,7 @@
       "url": "https://www.zalando.dk/scarosso-loafers-greysuede-sr612c02y-c11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/3ae6a666b6fa48139a45c8492d681952/96d30edd293e4491bcc4339d735786c5.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -4352,7 +3889,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4380,7 +3917,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4408,7 +3945,7 @@
         2090
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4436,35 +3973,7 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_type": "Mokkasiner",
-      "color": "dark brown suede",
-      "title": "Scarosso - Mokkasiner - dark brown suede",
-      "url": "https://www.zalando.dk/scarosso-mokkasiner-dark-brown-suede-sr612c02k-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/878a188fccce4caeaf890c5089fbfa79/7d3cdc628a8f424abc64fb2dfbda98c8.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoMokkasiner - dark brown suede2.205,00 kr",
-      "original_price": null,
-      "current_price": 2205,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        2205
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4492,7 +4001,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4520,7 +4029,7 @@
         1625
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4530,7 +4039,7 @@
       "url": "https://www.zalando.dk/scarosso-ballerinasko-m-rem-brown-calf-sr611e04f-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/46a4408cef2f4395aa1ae748d30b2c41/cb1ccacc298446c5a41d26f138c68ecb.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -4548,7 +4057,7 @@
         1625
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4576,7 +4085,7 @@
         1705
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4604,7 +4113,7 @@
         1395
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4632,7 +4141,7 @@
         2285
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4660,7 +4169,7 @@
         2940
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4670,7 +4179,7 @@
       "url": "https://www.zalando.dk/scarosso-ankelstoevler-brown-suede-sr612k02z-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/5a034e765d03487c99cae2bc2039871d/5ff66b2538ee4cfd9a18d682b04e1c07.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -4688,7 +4197,65 @@
         2245
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "ADRIANO",
+      "product_type": "Slip-on sandaler",
+      "color": "black calf",
+      "title": "Scarosso ADRIANO - Slip-on sandaler - black calf",
+      "url": "https://www.zalando.dk/scarosso-sandaler-black-calf-sr612g005-q11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/b1338ef711534e13921ddf3b25ce39f6/2f55477fe3e347f2abb3c4dbbc2ea8cd.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoADRIANO - Slip-on sandaler - black calf1.160,00 kr",
+      "original_price": null,
+      "current_price": 1160,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1160
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "ADRIANO",
+      "product_type": "Slip-on sandaler",
+      "color": "brown calf",
+      "title": "Scarosso ADRIANO - Slip-on sandaler - brown calf",
+      "url": "https://www.zalando.dk/scarosso-adriano-sandaler-brown-calf-sr612g004-o11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/a7f0a539a2024e9a8f6cbaf0f7c56c64/d066f993a020427bb3765f5de09a8ff6.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoADRIANO - Slip-on sandaler - brown calf1.160,00 kr",
+      "original_price": null,
+      "current_price": 1160,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1160
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4699,7 +4266,7 @@
       "url": "https://www.zalando.dk/scarosso-alessandro-loafers-black-croco-printed-calf-sr612c02a-q12.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/ee8a38ca63294c568751c46d8a45b9a4/a50ee74ff7404db3a991ba259baec59f.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -4717,7 +4284,7 @@
         2515
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4728,7 +4295,7 @@
       "url": "https://www.zalando.dk/scarosso-loafers-brown-suede-sr612c039-o12.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/8c3f9dbf99ae4560ada99b8b1a5403d3/37d3c68182a344c1b022cf104c1f6c06.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -4746,7 +4313,7 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4757,7 +4324,7 @@
       "url": "https://www.zalando.dk/scarosso-sneakers-brown-suede-sr612p014-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/f96f2184367444a48afb35a6d4c714e5/194292a94bc440da881351324049e8fb.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -4775,7 +4342,7 @@
         2670
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4804,36 +4371,7 @@
         1935
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_name": "AMEDEO",
-      "product_type": "Loafers",
-      "color": "blue",
-      "title": "Scarosso AMEDEO - Loafers - blue",
-      "url": "https://www.zalando.dk/scarosso-lar-at-ga-sko-blue-sr612c02n-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/d605bf818d45400190347f49f1a00805/4c6190fe65984bbc988002fbdf500c62.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoAMEDEO - Loafers - blue1.935,00 kr",
-      "original_price": null,
-      "current_price": 1935,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        1935
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4862,7 +4400,7 @@
         2285
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4891,7 +4429,65 @@
         2285
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "ANTONIO",
+      "product_type": "Sandaler",
+      "color": "brown calf",
+      "title": "Scarosso ANTONIO - Sandaler - brown calf",
+      "url": "https://www.zalando.dk/scarosso-antonio-cognac-sandaler-brown-calf-sr612g006-o11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/5e9b5e2354274db8859b52cce8f5c1e4/24da9696565d444db955cdd8f28eb2ea.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoANTONIO - Sandaler - brown calf1.395,00 kr",
+      "original_price": null,
+      "current_price": 1395,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1395
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "ANTONIO COGNAC",
+      "product_type": "Sandaler",
+      "color": "black",
+      "title": "Scarosso ANTONIO COGNAC - Sandaler - black",
+      "url": "https://www.zalando.dk/scarosso-antonio-cognac-sandaler-black-sr612g003-q11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/c8d701951b954573a75d42856c09ad0b/6e642401df314ab381d16eac0e46241d.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoANTONIO COGNAC - Sandaler - black1.395,00 kr",
+      "original_price": null,
+      "current_price": 1395,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1395
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4920,7 +4516,7 @@
         2440
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4949,7 +4545,7 @@
         1160
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -4960,7 +4556,7 @@
       "url": "https://www.zalando.dk/scarosso-sandaler-m-tasplit-brown-edit-calf-sr612g00v-o12.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/31732b201de5495cb4ec06b07238239b/c192755d13264dada128b5509c965760.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -4978,36 +4574,7 @@
         1240
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_name": "BASIL BLACK - Klassiske ankelboots",
-      "product_type": "light brown",
-      "color": "suede",
-      "title": "Scarosso BASIL BLACK - Klassiske ankelboots - light brown - suede",
-      "url": "https://www.zalando.dk/scarosso-basil-black-klassiske-ankelboots-light-brown-suede-sr612k036-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/2932b556a4a44af3895c2c3122e9a1ac/5ada72ca407f44d59dba47de247f8293.png?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoBASIL BLACK - Klassiske ankelboots - light brown - suede3.060,00 kr",
-      "original_price": null,
-      "current_price": 3060,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        3060
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5018,7 +4585,7 @@
       "url": "https://www.zalando.dk/scarosso-snoeresko-black-calf-sr612c06v-q11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/8b3eef39094f445eb782956a0084ec1a/c779cc0b5b1d48999107e7c34e4605a2.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -5036,7 +4603,7 @@
         2865
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5065,7 +4632,7 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5094,18 +4661,18 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
-      "product_name": "DUCCIO ABISSO",
-      "product_type": "Loafers",
-      "color": "dark blue suede",
-      "title": "Scarosso DUCCIO ABISSO - Loafers - dark blue suede",
-      "url": "https://www.zalando.dk/scarosso-duccio-abisso-loafers-dark-blue-suede-sr612c00u-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/faccf01a327b489085bf42cc827bbd49/b1db46228db948638e6a0c694409dfbc.jpg?imwidth=300&filter=packshot",
+      "product_name": "COSTANTINO",
+      "product_type": "Slip-on sandaler",
+      "color": "black calf",
+      "title": "Scarosso COSTANTINO - Slip-on sandaler - black calf",
+      "url": "https://www.zalando.dk/scarosso-costantino-sandaler-black-calf-sr611d001-q11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/db0bac1d681a41efaa796a85f61fcb93/a2a31fe0980d46b4a11aff6a713c7a7c.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -5113,17 +4680,17 @@
       "available": true,
       "size_assumption": "listing-url-filtered-by-size-42",
       "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoDUCCIO ABISSO - Loafers - dark blue suede2.245,00 kr",
+      "raw_card_text": "heart_outlinedScarossoCOSTANTINO - Slip-on sandaler - black calf1.240,00 kr",
       "original_price": null,
-      "current_price": 2245,
+      "current_price": 1240,
       "discount_percent": null,
       "discount_status": "no-discount-found",
       "explicit_discount_percent": null,
       "price_candidates": [
-        2245
+        1240
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5134,7 +4701,7 @@
       "url": "https://www.zalando.dk/scarosso-loafers-dark-brown-suede-sr612c01w-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/9f81e39af1974974b7793ac21d806c34/f4d6945547194585a0a066283854790c.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -5152,7 +4719,7 @@
         2245
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5181,7 +4748,7 @@
         2785
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5210,7 +4777,7 @@
         2940
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5221,7 +4788,7 @@
       "url": "https://www.zalando.dk/scarosso-business-sko-black-calf-sr612m00f-q11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/085e1f6689ce442780afab9db6e20931/c17be931a3f94b17a493b7421db6be77.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -5239,7 +4806,7 @@
         2015
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5250,7 +4817,7 @@
       "url": "https://www.zalando.dk/scarosso-enzo-ankelstoevler-dark-brown-calf-sr612k01i-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/099897a4ac684eef96af0f15ccba27aa/2977eaacd64d4abca37fb2f652780e56.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -5268,7 +4835,36 @@
         2630
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "FABIO",
+      "product_type": "Sneakers",
+      "color": "black black",
+      "title": "Scarosso FABIO - Sneakers - black black",
+      "url": "https://www.zalando.dk/scarosso-sneakers-black-black-sr612o008-q12.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/7a3c585d032e48c0992f135675e012e7/e31c8fbf059b43e6a07b9a2c87a4804c.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoFABIO - Sneakers - black black1.935,00 kr",
+      "original_price": null,
+      "current_price": 1935,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1935
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5279,7 +4875,7 @@
       "url": "https://www.zalando.dk/scarosso-fabio-sneakers-brown-sr612o00b-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/68f2b2cb94654edf845cfa1f2786b431/8750496dcb62421ea33fd63df36ab317.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -5297,7 +4893,7 @@
         1935
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5326,7 +4922,7 @@
         2285
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5355,36 +4951,7 @@
         2480
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_name": "GIANCARLO",
-      "product_type": "Støvletter",
-      "color": "black calf",
-      "title": "Scarosso GIANCARLO - Støvletter - black calf",
-      "url": "https://www.zalando.dk/scarosso-giancarlo-stoevletter-black-calf-sr612k00j-q11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/0b6b79c8c91a42cda027a40b8a3fd015/4a19e585d7f8432e96358533c3cf8de9.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoGIANCARLO - Støvletter - black calf2.480,00 kr",
-      "original_price": null,
-      "current_price": 2480,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        2480
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5395,7 +4962,7 @@
       "url": "https://www.zalando.dk/scarosso-giove-snoresko-schwarz-sr612a00w-802.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/37bbdf084c14409fb846545e00132832/72517ca47e884e898168b5bc2dc54a7a.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -5413,7 +4980,7 @@
         2170
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5424,7 +4991,7 @@
       "url": "https://www.zalando.dk/scarosso-halbschuh-ballo-snoresko-schwarz-sr612a00b-802.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/9c008ba66e334be089b7759bd284f187/9b9db631167247279d4421bfdc3c88e6.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -5442,7 +5009,7 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5471,7 +5038,7 @@
         2480
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5500,7 +5067,7 @@
         3135
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5511,7 +5078,7 @@
       "url": "https://www.zalando.dk/scarosso-helmut-green-nylon-ankelboots-med-snoere-khaki-green-nylon-sr612k037-n11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/eaf02b786ef04b6888bd1fd256f01d6f/100270697e674e73b28838126a2784c4.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -5529,7 +5096,7 @@
         3135
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5558,7 +5125,7 @@
         3135
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5569,7 +5136,7 @@
       "url": "https://www.zalando.dk/scarosso-snoerestoevletter-dark-brown-suede-sr612k02y-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/ee058950c9804657b8c7aa509aa5739e/6a35e9420fd14f069442258c91b927a7.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -5587,7 +5154,7 @@
         3135
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5616,36 +5183,7 @@
         2285
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_name": "JACOB",
-      "product_type": "Snøresko",
-      "color": "brown suede",
-      "title": "Scarosso JACOB - Snøresko - brown suede",
-      "url": "https://www.zalando.dk/scarosso-jacob-snoeresko-brown-suede-sr612m00x-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/134f59de926b451192147c130b235d8d/32e0a5756a9c4236984c9b223c8ece6f.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoJACOB - Snøresko - brown suede2.245,00 kr",
-      "original_price": null,
-      "current_price": 2245,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        2245
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5674,7 +5212,7 @@
         2555
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5703,7 +5241,7 @@
         2785
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5732,7 +5270,7 @@
         2130
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5761,7 +5299,7 @@
         2245
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5790,7 +5328,7 @@
         2245
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5819,7 +5357,7 @@
         2480
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5848,7 +5386,7 @@
         3060
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5877,7 +5415,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5906,36 +5444,7 @@
         2090
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_name": "Loafers",
-      "product_type": "dark brown",
-      "color": "calf",
-      "title": "Scarosso Loafers - dark brown - calf",
-      "url": "https://www.zalando.dk/scarosso-loafers-dark-brown-calf-sr611e05v-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/d8f40d80550242088b1df700367fe70b/f82caeabb112466baab6c02096dacbd1.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoLoafers - dark brown - calf3.060,00 kr",
-      "original_price": null,
-      "current_price": 3060,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        3060
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5964,7 +5473,36 @@
         2440
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "Loafers",
+      "product_type": "dark brown",
+      "color": "calf",
+      "title": "Scarosso Loafers - dark brown - calf",
+      "url": "https://www.zalando.dk/scarosso-loafers-dark-brown-calf-sr611e05v-o11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/d8f40d80550242088b1df700367fe70b/f82caeabb112466baab6c02096dacbd1.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoLoafers - dark brown - calf3.060,00 kr",
+      "original_price": null,
+      "current_price": 3060,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        3060
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -5993,7 +5531,7 @@
         2170
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6022,7 +5560,7 @@
         2170
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6051,7 +5589,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6062,7 +5600,7 @@
       "url": "https://www.zalando.dk/scarosso-loafers-beige-suede-sr612c01e-b11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/302f17ec4ea84fca871b6739df82465a/dc2092ac34be45478288ced004d6efec.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -6080,7 +5618,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6109,7 +5647,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6138,7 +5676,36 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "LUDOVICO",
+      "product_type": "Loafers",
+      "color": "sand suede",
+      "title": "Scarosso LUDOVICO - Loafers - sand suede",
+      "url": "https://www.zalando.dk/scarosso-ludovico-loafers-sand-suede-sr612c01e-b12.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/77e979eaf3fe4819baf5d6f012e3459e/a2ca07ba80a24fa883330ec3f6f88e32.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoLUDOVICO - Loafers - sand suede2.050,00 kr",
+      "original_price": null,
+      "current_price": 2050,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        2050
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6167,7 +5734,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6196,7 +5763,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6225,7 +5792,65 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "LUDOVICO",
+      "product_type": "Mokkasiner",
+      "color": "sage green suede",
+      "title": "Scarosso LUDOVICO - Mokkasiner - sage green suede",
+      "url": "https://www.zalando.dk/scarosso-loafers-sage-green-suede-sr612c028-m11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/41a3f010d2a2450087d48977925c4db7/a9b5d989a0fc42f9bbc1d5d95a08e134.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoLUDOVICO - Mokkasiner - sage green suede2.050,00 kr",
+      "original_price": null,
+      "current_price": 2050,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        2050
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "MANUEL",
+      "product_type": "Espadrilles",
+      "color": "beige suede",
+      "title": "Scarosso MANUEL - Espadrilles - beige suede",
+      "url": "https://www.zalando.dk/scarosso-manuel-espadrilles-beige-suede-sr612c02q-b11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/468d157bd71c4019a79bbc423810540a/9bae10d196614420b13f209d35697028.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoMANUEL - Espadrilles - beige suede970,00 kr",
+      "original_price": null,
+      "current_price": 970,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        970
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6236,7 +5861,7 @@
       "url": "https://www.zalando.dk/scarosso-manuel-espadrilles-blue-suede-sr612c02c-k11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/71924feb58a3408b907132b114002484/f86457e8dc724844b618acbc233043b5.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -6254,7 +5879,7 @@
         970
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6283,7 +5908,7 @@
         970
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6312,7 +5937,7 @@
         1240
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6341,7 +5966,7 @@
         1935
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6352,7 +5977,7 @@
       "url": "https://www.zalando.dk/scarosso-espadrilles-white-canvas-sr612c06z-a11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/20ff1e1b4377471d92f732d55c704dff/ae3c943f1ae34637ab08d31a71e9c0d2.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -6370,103 +5995,16 @@
         1240
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
-      "product_name": "MARZIO",
-      "product_type": "Loafers",
-      "color": "brown calf leather",
-      "title": "Scarosso MARZIO - Loafers - brown calf leather",
-      "url": "https://www.zalando.dk/scarosso-loafers-brown-calf-leather-sr612c031-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/1249979a11aa4a15a031a97f24c1ef2c/66bb0fbad7f546e1aa88392e76170849.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoMARZIO - Loafers - brown calf leather2.130,00 kr",
-      "original_price": null,
-      "current_price": 2130,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        2130
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_name": "MARZIO",
-      "product_type": "Loafers",
-      "color": "taupe suede",
-      "title": "Scarosso MARZIO - Loafers - taupe suede",
-      "url": "https://www.zalando.dk/scarosso-loafers-taupe-suede-sr612c02l-b11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/08daf43239854f62a100c45a1782dbbe/fc3c707096e54aaaac0e4dfb7da8946f.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoMARZIO - Loafers - taupe suede2.130,00 kr",
-      "original_price": null,
-      "current_price": 2130,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        2130
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_name": "PERCY BLACK STUDDED - Business-sko",
-      "product_type": "black",
-      "color": "calf",
-      "title": "Scarosso PERCY BLACK STUDDED - Business-sko - black - calf",
-      "url": "https://www.zalando.dk/scarosso-percy-black-studded-snoeresko-black-calf-sr612c07b-q11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/b7e142097d0a40de97c2fb6ee2ff6085/137258b8b0a448efb694d67c0bbfdd3a.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "Nyhedheart_outlinedScarossoPERCY BLACK STUDDED - Business-sko - black - calf3.135,00 kr",
-      "original_price": null,
-      "current_price": 3135,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        3135
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_name": "PERCY BLACK STUDDED - Business-sko",
-      "product_type": "burgundy",
-      "color": "calf",
-      "title": "Scarosso PERCY BLACK STUDDED - Business-sko - burgundy - calf",
-      "url": "https://www.zalando.dk/scarosso-percy-black-studded-snoeresko-burgundy-calf-sr612c07b-g11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/9186551c4bfe4d769c3b626eb06a61e2/d72b2ace8e0e43a1bac186655178b7fe.jpg?imwidth=300&filter=packshot",
+      "product_name": "MICHAEL",
+      "product_type": "Mokkasiner",
+      "color": "dark brown suede",
+      "title": "Scarosso MICHAEL - Mokkasiner - dark brown suede",
+      "url": "https://www.zalando.dk/scarosso-michael-mokkasiner-dark-brown-sr612c01h-o11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/39155cd664f34854bbc54f04b578e1c2/1f62d3e95a4040a5b26233f63aaae401.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
       "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
@@ -6476,17 +6014,17 @@
       "available": true,
       "size_assumption": "listing-url-filtered-by-size-42",
       "material_filter": [],
-      "raw_card_text": "Nyhedheart_outlinedScarossoPERCY BLACK STUDDED - Business-sko - burgundy - calf2.865,00 kr",
+      "raw_card_text": "heart_outlinedScarossoMICHAEL - Mokkasiner - dark brown suede1.740,00 kr",
       "original_price": null,
-      "current_price": 2865,
+      "current_price": 1740,
       "discount_percent": null,
       "discount_status": "no-discount-found",
       "explicit_discount_percent": null,
       "price_candidates": [
-        2865
+        1740
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6515,7 +6053,7 @@
         1510
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6544,7 +6082,7 @@
         2480
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6573,7 +6111,7 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6602,36 +6140,7 @@
         1895
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_name": "RODRIGO",
-      "product_type": "Business sko",
-      "color": "black patent",
-      "title": "Scarosso RODRIGO - Business sko - black patent",
-      "url": "https://www.zalando.dk/scarosso-snoeresko-black-patent-sr612m00m-q11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/c07d6d2c3f574890859149bc7b5a8b90/b6426c7f01f24a88989b77f4918b353c.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoRODRIGO - Business sko - black patent2.440,00 kr",
-      "original_price": null,
-      "current_price": 2440,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        2440
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6660,7 +6169,7 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6689,7 +6198,7 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6718,7 +6227,7 @@
         2905
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6747,7 +6256,7 @@
         2865
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6758,7 +6267,7 @@
       "url": "https://www.zalando.dk/scarosso-stoevletter-black-calf-sr612k032-q11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/17534132e9424162bf60c06b2ca6c70d/99280263de5e4c10bf1fd7cfb2cda9c7.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -6776,7 +6285,7 @@
         2905
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6787,7 +6296,7 @@
       "url": "https://www.zalando.dk/scarosso-scarosso-klassiske-ankelboots-dark-brown-suede-sr612k032-o12.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/0cbecd558f3549e8ac59cc62561572c0/6de5d2fd65fc4be68a1b8a0e6e2ff06e.png?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -6805,7 +6314,7 @@
         2905
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6816,7 +6325,7 @@
       "url": "https://www.zalando.dk/scarosso-scarosso-slip-on-sandaler-brown-raffia-sr612i006-o12.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/7b8da477dd274f33bf9f3b5be89d57d9/bbab2e521d16415e97577a41d969d244.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -6834,7 +6343,7 @@
         1470
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6863,7 +6372,7 @@
         1470
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6892,7 +6401,7 @@
         1470
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6921,7 +6430,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6950,7 +6459,7 @@
         2865
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -6979,7 +6488,36 @@
         2785
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "SILVIO",
+      "product_type": "Business sko",
+      "color": "dark brown calf",
+      "title": "Scarosso SILVIO - Business sko - dark brown calf",
+      "url": "https://www.zalando.dk/scarosso-silvio-business-sko-dark-brown-calf-sr612m00g-o11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/56ce9fa75c204612a651f4f70ba6e477/f0606049147247c7be5a33d45391ef64.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoSILVIO - Business sko - dark brown calf2.205,00 kr",
+      "original_price": null,
+      "current_price": 2205,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        2205
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7008,7 +6546,7 @@
         1510
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7037,7 +6575,7 @@
         1510
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7066,7 +6604,7 @@
         1510
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7095,7 +6633,7 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7124,36 +6662,7 @@
         2050
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
-    },
-    {
-      "brand": "Scarosso",
-      "product_name": "SPENCER BLACK STUDDED - Business-loafers",
-      "product_type": "black",
-      "color": "calf",
-      "title": "Scarosso SPENCER BLACK STUDDED - Business-loafers - black - calf",
-      "url": "https://www.zalando.dk/scarosso-spencer-black-studded-slip-ons-black-calf-sr612c07c-q11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/d07d9bef125d45ddbd54e747eb7237a9/ea96b049fbe2431a8102bd34f40d4eb0.jpg?imwidth=300&filter=packshot",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-      "monitor_ids": [
-        "zalando-scarosso-shoes-42"
-      ],
-      "target_size": "42",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-42",
-      "material_filter": [],
-      "raw_card_text": "Nyhedheart_outlinedScarossoSPENCER BLACK STUDDED - Business-loafers - black - calf3.135,00 kr",
-      "original_price": null,
-      "current_price": 3135,
-      "discount_percent": null,
-      "discount_status": "no-discount-found",
-      "explicit_discount_percent": null,
-      "price_candidates": [
-        3135
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7182,16 +6691,16 @@
         2515
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
       "product_name": "STEFANO",
       "product_type": "Loafers",
-      "color": "black calf",
-      "title": "Scarosso STEFANO - Loafers - black calf",
-      "url": "https://www.zalando.dk/scarosso-loafers-black-calf-sr612c01l-q11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/da737fce010c40efbb9aecc8c400f54d/bbb33ce0feeb42b291a40bc882fb4626.jpg?imwidth=300&filter=packshot",
+      "color": "black suede",
+      "title": "Scarosso STEFANO - Loafers - black suede",
+      "url": "https://www.zalando.dk/scarosso-loafers-black-suede-sr612c01l-q13.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/2fcd50f0d44b4f19b39265dafdf0da2e/c06767ae28b243e0ab44975dade77dc6.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
       "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
@@ -7201,17 +6710,18 @@
       "available": true,
       "size_assumption": "listing-url-filtered-by-size-42",
       "material_filter": [],
-      "raw_card_text": "heart_outlinedScarossoSTEFANO - Loafers - black calf2.205,00 kr",
+      "raw_card_text": "Dealheart_outlinedScarossoSTEFANO - Loafers - black suede1.980,00 krSidste laveste pris:2.205,00 kr-10%",
       "original_price": null,
-      "current_price": 2205,
+      "current_price": 1980,
       "discount_percent": null,
       "discount_status": "no-discount-found",
       "explicit_discount_percent": null,
       "price_candidates": [
-        2205
+        2205,
+        1980
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7240,7 +6750,7 @@
         2245
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7269,7 +6779,7 @@
         2750
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7280,7 +6790,7 @@
       "url": "https://www.zalando.dk/scarosso-thomas-snoerestoevletter-dark-brown-calf-sr612c059-o11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/34211e5550c444e4acaccb47e9d2b77a/8320dede0f4c4aa299f0e1747e3a2577.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -7298,7 +6808,36 @@
         2630
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "TITO MORO",
+      "product_type": "Slip-on sandaler",
+      "color": "brown calf",
+      "title": "Scarosso TITO MORO - Slip-on sandaler - brown calf",
+      "url": "https://www.zalando.dk/scarosso-sandaler-brown-calf-sr612g000-o11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/4119a5a32dc7476cbdf767ca9df959a4/40869268cd7b42e9b660010a2eff1150.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoTITO MORO - Slip-on sandaler - brown calf1.275,00 kr",
+      "original_price": null,
+      "current_price": 1275,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1275
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7327,7 +6866,7 @@
         1895
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7356,7 +6895,7 @@
         2555
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7385,7 +6924,7 @@
         1895
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7414,7 +6953,7 @@
         1160
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7443,7 +6982,7 @@
         1160
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7472,7 +7011,7 @@
         2170
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7483,7 +7022,7 @@
       "url": "https://www.zalando.dk/scarosso-loafers-blue-calf-sr612c00o-k11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/580c8d6abd2e4839b058734e30464ce6/9ca2f3c166844d07989101da6cfc2ee8.jpg?imwidth=300&filter=packshot",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
       "monitor_ids": [
         "zalando-scarosso-shoes-42"
       ],
@@ -7501,7 +7040,7 @@
         2710
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "Scarosso",
@@ -7530,7 +7069,65 @@
         2360
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z"
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "WILLIAM IV POKER - Loafers",
+      "product_type": "brown",
+      "color": "velvet",
+      "title": "Scarosso WILLIAM IV POKER - Loafers - brown - velvet",
+      "url": "https://www.zalando.dk/scarosso-loafers-brown-velvet-sr612c076-o11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/dfc0beb89a8b4c6686689e9997ff84bb/cba2b9372a544dbb96d2fa510c66e419.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoWILLIAM IV POKER - Loafers - brown - velvet930,00 kr",
+      "original_price": null,
+      "current_price": 930,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        930
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
+    },
+    {
+      "brand": "Scarosso",
+      "product_name": "WOOSTER II",
+      "product_type": "Business loafers",
+      "color": "black/brushed calf",
+      "title": "Scarosso WOOSTER II - Business loafers - black/brushed calf",
+      "url": "https://www.zalando.dk/scarosso-wooster-business-loafers-black-brushed-calf-sr612c01g-q11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/9c55af33605e4d80acdec827bfa0adc3/00073348042844588925620e60188dce.jpg?imwidth=300&filter=packshot",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/",
+      "monitor_ids": [
+        "zalando-scarosso-shoes-42"
+      ],
+      "target_size": "42",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-42",
+      "material_filter": [],
+      "raw_card_text": "heart_outlinedScarossoWOOSTER II - Business loafers - black/brushed calf2.595,00 kr",
+      "original_price": null,
+      "current_price": 2595,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        2595
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z"
     },
     {
       "brand": "The Kooples",
@@ -7563,7 +7160,7 @@
         2310
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7597,7 +7194,7 @@
         2995
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7631,7 +7228,7 @@
         1695
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7665,7 +7262,7 @@
         2295
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7677,7 +7274,7 @@
       "url": "https://www.zalando.dk/tiger-of-sweden-tenuta-bukser-clay-ti522e07k-b11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/fe1316e3001d4b0496822756f3fd2701/61bc739862fd48cc8087fcfda85766d1.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -7699,7 +7296,7 @@
         1495
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7733,7 +7330,7 @@
         1495
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7767,7 +7364,7 @@
         1495
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7801,7 +7398,7 @@
         2595
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7835,7 +7432,41 @@
         1895
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "Tiger of Sweden",
+      "product_name": "TOMMIE",
+      "product_type": "Bukser",
+      "color": "blue function",
+      "title": "Tiger of Sweden TOMMIE - Bukser - blue function",
+      "url": "https://www.zalando.dk/tiger-of-sweden-tommie-bukser-blue-function-ti522e07w-k11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/2cecd1a47a5b418bbcc14f8da8fca921/a858c4cdf02a44a7ba74d28ba5d7fdd1.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "DesignerNyhedheart_outlinedTiger of SwedenTOMMIE - Bukser - blue function1.895,00 kr",
+      "original_price": null,
+      "current_price": 1895,
+      "discount_percent": null,
+      "discount_status": "no-discount-found",
+      "explicit_discount_percent": null,
+      "price_candidates": [
+        1895
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7869,7 +7500,7 @@
         959
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7903,11 +7534,11 @@
         959
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     }
   ],
-  "match_count": 36,
+  "match_count": 37,
   "matches": [
     {
       "brand": "BOSS",
@@ -7940,7 +7571,7 @@
         1083
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -7975,7 +7606,7 @@
         873
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8010,7 +7641,7 @@
         873
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8045,7 +7676,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8080,7 +7711,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8115,7 +7746,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8150,7 +7781,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8185,7 +7816,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8220,7 +7851,7 @@
         299
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8255,7 +7886,7 @@
         898
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8290,7 +7921,7 @@
         798
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8325,7 +7956,7 @@
         1248
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8360,7 +7991,42 @@
         898
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "BOSS",
+      "product_name": "H-PERIN-PL-WG-264",
+      "product_type": "Bukser",
+      "color": "dark blue",
+      "title": "BOSS H-PERIN-PL-WG-264 - Bukser - dark blue",
+      "url": "https://www.zalando.dk/boss-perin-bukser-dark-blue-bb122e1dc-k11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/cbc2ecc6543541adb3ef60b6100cc880/19871508d04c4bd69b25d0a5ac68e6be.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "DealDesignerheart_outlinedBOSSH-PERIN-PL-WG-264 - Bukser - dark blue998,00 krMedianpris:1.995,00 kr-50%",
+      "original_price": 1995,
+      "current_price": 998,
+      "discount_percent": 50,
+      "discount_status": "calculated-from-prices",
+      "explicit_discount_percent": 50,
+      "price_candidates": [
+        1995,
+        998
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8395,7 +8061,7 @@
         1298
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8419,7 +8085,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "Dealheart_outlinedCalvin KleinMICRO BARLEYCORN SLIM - Bukser - roasted cashewfra648,00 krMedianpris:1.295,00 krSpar op til-50%",
+      "raw_card_text": "Dealheart_outlinedCalvin KleinMICRO BARLEYCORN SLIM - Bukser - roasted cashew648,00 krMedianpris:1.295,00 kr-50%",
       "original_price": 1295,
       "current_price": 648,
       "discount_percent": 50,
@@ -8430,7 +8096,42 @@
         648
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "Calvin Klein",
+      "product_name": "SLIM WOOL TEXTURED SUIT TROUSERS",
+      "product_type": "Bukser",
+      "color": "slate blue",
+      "title": "Calvin Klein SLIM WOOL TEXTURED SUIT TROUSERS - Bukser - slate blue",
+      "url": "https://www.zalando.dk/calvin-klein-micro-dot-slim-trouser-bukser-slate-blue-6ca22a03h-k11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/81e81c04402147e8aac7307340290440/33f7f69238814a5181c1c7b6c32f1bec.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "Dealheart_outlinedCalvin KleinSLIM WOOL TEXTURED SUIT TROUSERS - Bukser - slate blue673,00 krMedianpris:1.345,00 kr-50%",
+      "original_price": 1345,
+      "current_price": 673,
+      "discount_percent": 50,
+      "discount_status": "calculated-from-prices",
+      "explicit_discount_percent": 50,
+      "price_candidates": [
+        1345,
+        673
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8466,7 +8167,42 @@
         1248
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
+      "size_46_available": true
+    },
+    {
+      "brand": "KARL LAGERFELD",
+      "product_name": "TROUSERS",
+      "product_type": "Bukser",
+      "color": "black",
+      "title": "KARL LAGERFELD TROUSERS - Bukser - black",
+      "url": "https://www.zalando.dk/karl-lagerfeld-trousers-bukser-black-k4822a045-q11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/1b595cdc2baf4e8db4ec404d47125ec5/8d2ae12485bf43c89a44f41110a2707a.jpg?imwidth=300",
+      "site": "zalando.dk",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
+      "monitor_ids": [
+        "zalando-dk-mens-trousers-size-46"
+      ],
+      "target_size": "46",
+      "available": true,
+      "size_assumption": "listing-url-filtered-by-size-46",
+      "material_filter": [
+        "pure_cashmere",
+        "pure_linen",
+        "pure_wool"
+      ],
+      "raw_card_text": "DealDesignerheart_outlinedKARL LAGERFELDTROUSERS - Bukser - black1.148,00 krMedianpris:2.295,00 kr-50%",
+      "original_price": 2295,
+      "current_price": 1148,
+      "discount_percent": 50,
+      "discount_status": "calculated-from-prices",
+      "explicit_discount_percent": 50,
+      "price_candidates": [
+        2295,
+        1148
+      ],
+      "currency": "DKK",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8500,7 +8236,7 @@
         499
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8534,7 +8270,7 @@
         499
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8568,7 +8304,7 @@
         499
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8603,7 +8339,7 @@
         1167
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8638,42 +8374,7 @@
         1297
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "BOSS",
-      "product_name": "LENON",
-      "product_type": "Bukser",
-      "color": "blue",
-      "title": "BOSS LENON - Bukser - blue",
-      "url": "https://www.zalando.dk/boss-lenon-bukser-open-blue-bb122a0wz-k12.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/6c40fe4b3d3d486fb3c116ca767b7ce9/080153252de6495b8c76f272f33ce807.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "DealDesignerheart_outlinedSponsoreretBOSSLENON - Bukser - bluefra972,00 krMedianpris:1.495,00 krSpar op til-35%",
-      "original_price": 1495,
-      "current_price": 972,
-      "discount_percent": 35,
-      "discount_status": "calculated-from-prices",
-      "explicit_discount_percent": 35,
-      "price_candidates": [
-        1495,
-        972
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8708,7 +8409,7 @@
         842
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8732,7 +8433,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "Dealheart_outlinedSponsoreretCalvin KleinSLIM WOOL TEXTURED SUIT TROUSERS - Bukser - black oyster874,00 krMedianpris:1.345,00 kr-35%",
+      "raw_card_text": "Dealheart_outlinedCalvin KleinSLIM WOOL TEXTURED SUIT TROUSERS - Bukser - black oyster874,00 krMedianpris:1.345,00 kr-35%",
       "original_price": 1345,
       "current_price": 874,
       "discount_percent": 35,
@@ -8743,7 +8444,7 @@
         874
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8777,7 +8478,7 @@
         1102
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8800,7 +8501,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "DealMix & matchheart_outlinedSelectedHabitbukser - dark sapphire777,00 krMedianpris:1.195,00 kr-35%",
+      "raw_card_text": "DealMix & matchheart_outlinedSelectedHabitbukser - dark sapphirefra777,00 krMedianpris:1.195,00 krSpar op til-35%",
       "original_price": 1195,
       "current_price": 777,
       "discount_percent": 35,
@@ -8811,17 +8512,17 @@
         777
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
-      "brand": "Massimo Dutti",
-      "product_name": "100% LINEN TROUSERS WITH ELASTICATED WAIST",
+      "brand": "BOSS",
+      "product_name": "GENIUS",
       "product_type": "Bukser",
-      "color": "mottled dark blue",
-      "title": "Massimo Dutti 100% LINEN TROUSERS WITH ELASTICATED WAIST - Bukser - mottled dark blue",
-      "url": "https://www.zalando.dk/massimo-dutti-bukser-mottled-dark-blue-m3i22e0tv-k11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/6252ce84411e46b8b7b58ff4e4b8fefb/27baedb45c9d45f3a8b5958afebbe345.jpg?imwidth=300",
+      "color": "black",
+      "title": "BOSS GENIUS - Bukser - black",
+      "url": "https://www.zalando.dk/boss-genius-habitbukser-black-bb122a0vg-q11.html",
+      "image": "https://img01.ztat.net/article/spp-media-p1/ac85688f85fe47588ddca85f3e26b1fd/fe6ac5033461466b8d7007a12011c35e.jpg?imwidth=300",
       "site": "zalando.dk",
       "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
@@ -8835,18 +8536,18 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "Dealheart_outlinedMassimo Dutti100% LINEN TROUSERS WITH ELASTICATED WAIST - Bukser - mottled dark blue600,00 krMedianpris:900,00 kr-33%",
-      "original_price": 900,
-      "current_price": 600,
-      "discount_percent": 33.3,
+      "raw_card_text": "DealDesignerheart_outlinedBOSSGENIUS - Bukser - blackfra1.088,04 krMedianpris:1.633,74 krSpar op til-33%",
+      "original_price": 1633.74,
+      "current_price": 1088.04,
+      "discount_percent": 33.4,
       "discount_status": "calculated-from-prices",
       "explicit_discount_percent": 33,
       "price_candidates": [
-        900,
-        600
+        1633.74,
+        1088.04
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8858,7 +8559,7 @@
       "url": "https://www.zalando.dk/boss-habitbukser-light-beige-one-bb122a187-b11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/2d44e24123d64fb1b46b72155764ab08/d4768ca434c247818a3744fc120f804b.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -8882,7 +8583,7 @@
         1119.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8918,7 +8619,7 @@
         1259.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8953,7 +8654,7 @@
         1259.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -8988,7 +8689,7 @@
         1259.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -9023,7 +8724,7 @@
         1259.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -9035,7 +8736,7 @@
       "url": "https://www.zalando.dk/hugo-bukser-open-blue-thirtyeight-hu722e0mx-k11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/9a8068b79c2c446e91dc3d6d703c5b48/590f2730d6c441e59cb4c49e15ede7b9.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -9059,43 +8760,7 @@
         874.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
-      "size_46_available": true
-    },
-    {
-      "brand": "HUGO",
-      "product_name": "HUGO GATUR264",
-      "product_type": "Bukser",
-      "color": "brown melange three",
-      "title": "HUGO HUGO GATUR264 - Bukser - brown melange three",
-      "url": "https://www.zalando.dk/hugo-hugo-gatur264-habitbukser-brown-melange-three-hu722e0ne-o11.html",
-      "image": "https://img01.ztat.net/article/spp-media-p1/3152bdd24f9b43d5968e117a23157f55/390a9204e3bd47df8908d7642244cb85.jpg?imwidth=300",
-      "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
-      "monitor_ids": [
-        "zalando-dk-mens-trousers-size-46"
-      ],
-      "target_size": "46",
-      "available": true,
-      "size_assumption": "listing-url-filtered-by-size-46",
-      "material_filter": [
-        "pure_cashmere",
-        "pure_linen",
-        "pure_wool"
-      ],
-      "raw_card_text": "DealDesignerheart_outlinedHUGOHUGO GATUR264 - Bukser - brown melange three1.049,30 krNormalpris:1.499,00 kr-30%Sidste laveste pris:1.199,20 kr-13%",
-      "original_price": 1499,
-      "current_price": 1049.3,
-      "discount_percent": 30,
-      "discount_status": "calculated-from-prices",
-      "explicit_discount_percent": 30,
-      "price_candidates": [
-        1499,
-        1199.2,
-        1049.3
-      ],
-      "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -9107,7 +8772,7 @@
       "url": "https://www.zalando.dk/hugo-hugo-hogan263x-bukser-dark-blue-five-hu722a0sc-k11.html",
       "image": "https://img01.ztat.net/article/spp-media-p1/8e436941a364446c87e66cd1169c41c1/8629314a03754639bda3c5b7b0352609.jpg?imwidth=300",
       "site": "zalando.dk",
-      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
+      "source_url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool",
       "monitor_ids": [
         "zalando-dk-mens-trousers-size-46"
       ],
@@ -9130,7 +8795,7 @@
         909.3
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     },
     {
@@ -9154,7 +8819,7 @@
         "pure_linen",
         "pure_wool"
       ],
-      "raw_card_text": "DealDesignerheart_outlinedSponsoreretOscar JacobsonDEL - Bukser - balsam green1.189,00 krMedianpris:1.699,00 kr-30%",
+      "raw_card_text": "DealDesignerheart_outlinedOscar JacobsonDEL - Bukser - balsam green1.189,00 krMedianpris:1.699,00 kr-30%",
       "original_price": 1699,
       "current_price": 1189,
       "discount_percent": 30,
@@ -9165,7 +8830,7 @@
         1189
       ],
       "currency": "DKK",
-      "checked_at": "2026-12-04T04:44:37.441Z",
+      "checked_at": "2026-12-05T12:31:52.047Z",
       "size_46_available": true
     }
   ],
@@ -9174,8 +8839,8 @@
     "successful_pages": 4,
     "failed_pages": 0,
     "failures": [],
-    "scanned_product_count": 249,
-    "published_product_count": 36
+    "scanned_product_count": 238,
+    "published_product_count": 37
   },
   "debug": {
     "pages": [
@@ -9188,7 +8853,7 @@
       {
         "monitor_id": "zalando-dk-mens-trousers-size-46",
         "url": "https://www.zalando.dk/herretoej-bukser/__stoerrelse-46/?upper_material=pure_cashmere.pure_linen.pure_wool&p=2",
-        "product_count": 64,
+        "product_count": 52,
         "error": null
       },
       {
@@ -9200,13 +8865,13 @@
       {
         "monitor_id": "zalando-scarosso-shoes-42",
         "url": "https://www.zalando.dk/herresko/scarosso__stoerrelse-42/?p=2",
-        "product_count": 74,
+        "product_count": 70,
         "error": null
       }
     ],
-    "products_with_discount": 51,
-    "products_below_minimum_discount": 15,
-    "products_without_discount": 198,
+    "products_with_discount": 49,
+    "products_below_minimum_discount": 12,
+    "products_without_discount": 189,
     "products_without_price": 0
   }
 }
